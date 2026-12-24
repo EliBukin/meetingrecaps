@@ -39,14 +39,14 @@
  <li><strong>App:</strong> Bukin AI Meeting Recaps (bukin.meetingrecaps), for Android 10 or newer</li>
  <li><strong>Developer:</strong> Eli Bukin, an individual developer in Rehovot, Israel</li>
  <li><strong>Contact for privacy and support:</strong> <a href="mailto:dev.mechanics998877@gmail.com">dev.mechanics998877@gmail.com</a></li>
- <li><strong>Last updated:</strong> December 23, 2026</li>
+ <li><strong>Last updated:</strong> December 24, 2026</li>
 </ul>
 <h2>In short</h2>
 <ol>
  <li><strong>We never upload your audio.</strong> Recording and transcripts happen on your phone, without an account. Recording never needs the internet; transcripts need it only to download the speech pack of your language.</li>
  <li><strong>Only when you ask</strong> ("Make recap", or a question in Ask), the app sends the <strong>text</strong> of that one transcript to our servers and to our AI provider, Anthropic. You agree to this once, on a screen before the first time.</li>
  <li><strong>We don't store that text on our servers.</strong> Anthropic deletes it within 30 days, keeps it longer only if its safety system flags it or the law requires it (section 6), and does not train AI on it.</li>
- <li>Our servers keep only what they need to count your AI hours and stop abuse: scrambled codes, counters and your purchase state. <strong>Not your email, not your name, not your words.</strong> The one exception: an AI text that you report to us, with its quote from the transcript if it has one (section 4).</li>
+ <li>Our servers keep only what they need to count your AI hours, handle your purchases and stop abuse: scrambled codes, counters and your purchase state. <strong>Not your email, not your name, not your words.</strong> The one exception: an AI text that you report to us, with its quote from the transcript if it has one (section 4).</li>
  <li><strong>No ads. No selling of data. No cloud backup.</strong></li>
  <li>Sign-in, the cloud AI and purchases are <strong>for users 18 and over</strong>.</li>
 </ol>
@@ -97,7 +97,7 @@
 <thead><tr><th>What</th><th>How long</th></tr></thead>
 <tbody>
 <tr><td>Your account: the scrambled code of your Google ID, the one-way code for your Google Play purchases, when the account was made, a session number (so "Sign out" works), your plan, the dates of your paid time and the minutes already used when it started</td><td>Until you delete your account</td></tr>
-<tr><td>Your AI minutes per day and per month, and your AI cost per month</td><td>About 1 to 2 months</td></tr>
+<tr><td>Your AI minutes per day and per month, and your AI cost per month (the minutes used from a paid order have their own row below)</td><td>About 1 to 2 months</td></tr>
 <tr><td>A record of each AI request: the scrambled code of your Google ID, a request number, a one-way fingerprint of the request (it can't be turned back into your text), the scrambled install ID, whether it was a recap or a question, your plan, the times, the status, any free repeat, minutes, cost, AI model, the version of our AI instructions and the error code</td><td>35 days</td></tr>
 <tr><td>The cost set aside for an AI request while it runs (with the scrambled code of your Google ID and, for a pack, its order number)</td><td>Until the AI answers; if it never does, 15 minutes</td></tr>
 <tr><td>Recent attempts (for the request limits)</td><td>2 hours</td></tr>
@@ -112,6 +112,7 @@
 <tr><td>A separate record of your purchase token, with its last state from Google</td><td>60 days after the subscription ends, or until you delete your account if that comes first. (Your order, in the row above, keeps its token until you delete your account.)</td></tr>
 <tr><td>Your hours packs (for each pack: order number, purchase token, product, time of purchase, minutes added, minutes left, the AI cost of its hours, whether and when it was refunded, when its hours ended, and whether it was a test purchase)</td><td>Until you delete your account, or until 60 days after the pack's hours are used up or refunded, if that comes first (one exception, below the table)</td></tr>
 <tr><td>Which pack paid for each AI run</td><td>Until the end of that month (at least one day)</td></tr>
+<tr><td>For each paid order (a month of a plan, or an hours pack): the order number, on which days its AI hours were used, how many minutes each day, and the scrambled code of your Google ID. We keep it to show what was used, if we must handle a cancellation or a dispute about a purchase</td><td>180 days after the last day of use (a pack's list stays at least as long as the pack's own record), or until you delete your account, if that comes first</td></tr>
 <tr><td>A one-way mark of each pack's order number (not linked to your account), so an order is never added twice</td><td>Until 60 days after the pack's hours are used up or refunded; if you delete your account first, until 60 days after the deletion (one exception, below the table)</td></tr>
 <tr><td>A pack purchase token that gave no hours (refused, cancelled, a payment that never went through, or a purchase sent again after an account deletion)</td><td>60 days after it came. If we told the app its hours were added, not before Google Play shows the purchase as consumed or refunded</td></tr>
 <tr><td>If you got a refund for a pack you had already used, and the refund was not from us: a one-way mark of your account. During this time we add no hours from a new pack (Terms, section 6).</td><td>60 days after the refund, also if you delete your account</td></tr>
@@ -122,6 +123,7 @@
 </tbody>
 </table></div>
 <p>Our servers delete old records every 15 minutes, so a record can stay up to 15 minutes longer than this table says.</p>
+<p>We also keep monthly totals, for example how many plans were bought, how many were refunded, and what the AI of the refunded ones cost us. They hold no account, order number or name. We keep them for about 2 years.</p>
 <p><strong>A copy for repair.</strong> If our database breaks, Cloudflare can bring it back as it was at any moment of the last 30 days. A deleted record is gone from this copy too within 30 days.</p>
 <p><strong>Pack purchases that Google Play hasn't closed yet.</strong> While Google Play doesn't yet show a pack purchase as consumed or refunded, we keep that pack's record and its one-way mark until it does, even past the times above. Normally this takes a few minutes after you buy: as soon as we add a pack's hours, we tell Google Play the purchase is consumed (Google's word for a one-time purchase that was delivered), so it can never be added twice. After an account deletion, the one-way mark stays, and of the pack's record only the order number, the product, the purchase token and the dates we need to delete them, with no link to your account.</p>
 <p><strong>Reported texts.</strong> To improve the AI texts, we may review reported texts with the help of Claude through Anthropic's API, under the same terms as the app's AI service.</p>
@@ -154,7 +156,7 @@
  <li><strong>Google</strong> provides sign-in, Play Integrity, Google Play Billing, the speech-model downloads (Play Asset Delivery), Google Play's age check (section 9) and Google Play's rating box (section 8). Google handles that data under its own privacy policy.</li>
 </ol>
 <p><strong>What Google Play tells us.</strong> If you install the app from Google Play, Google gives us statistics such as install counts and, if you agreed to share usage and diagnostics data with Google, crash and performance reports about the app. If you buy a plan or an hours pack, Google Play's sales reports give us the order number, its date and time, the price and tax, the phone model and your country and, for some orders, your state or region, city and postcode. We use them only for bookkeeping, tax and refunds, and keep them for as long as tax law requires. Google Play keeps its own sales reports; we can read them but can't change or delete them.</p>
-<p>Our servers also ask Google Play about purchases by themselves: about yours, for example when a paid period ends or while a payment or a pack purchase is not finished (they send the purchase token and get its state), and at least once a day for the list of this app's refunded orders (we use the order numbers and dates).</p>
+<p>Our servers also ask Google Play about purchases by themselves. About yours: about once a day while a plan runs, when a paid period ends, and while a payment or a pack purchase is not finished. They send the purchase token and get the purchase's state and details, such as its dates, its order number and your Google Play country. At least once a day they also read the list of this app's refunded orders. From it we use the order numbers, the dates, and Google's codes for who started the refund and why.</p>
 <p><strong>Our web pages.</strong> This policy, the Terms, our home page and the page about deleting your account are hosted by GitHub, Inc. (USA). When you open them, GitHub sees your IP address, under its own privacy statement. The page where you sign in with Google and delete the account runs on our own servers (Cloudflare). It loads Google's sign-in button from Google, so Google sees your IP address. It sends our servers a Google sign-in token, which we use only to check that the account is yours and to delete it.</p>
 <p>We do not sell your data. We do not share it for advertising. There are no ads in the app.</p>
 <h2>7. Where your data goes, and countries</h2>
